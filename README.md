@@ -47,43 +47,56 @@ A simple idea: **your music, right inside your terminal.**
 
 ## ✦ Features
 
-\<table> \<tr> \<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ### ♫ Music Playback
 
 Play local audio files straight from the terminal.
 
-\</td> \<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ### ⌨ Keyboard Navigation
 
 Move through your library with the arrow keys and play tracks with Enter.
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
 ### ◉ Track Navigation
 
 Jump to the next or previous track with a single key press.
 
-\</td> \<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ### ◈ Volume Control
 
 Raise or lower playback volume with `+` and `-`.
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
 ### ▣ Playback Management
 
 Pause, resume, and stop playback from the keyboard.
 
-\</td> \<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ### ⚡ Python Powered
 
 Built with Python 3.12+, Pygame, and Readchar.
 
-\</td> \</tr> \</table>
+\</td>
+\</tr>
+\</table>
 
 ## ⌨ Keyboard Shortcuts
 
@@ -216,9 +229,7 @@ OX-Player/
 
 *Fuel the code. Keep the music playing.*
 
-\<a href="#-developer">
-\<img src="[https://img.shields.io/badge/☕\_BUY_THE_DEVELOPER_A_COFFEE-6F4E37?style=for-the-badge&labelColor=0B0F14](https://img.shields.io/badge/☕_BUY_THE_DEVELOPER_A_COFFEE-6F4E37?style=for-the-badge\&labelColor=0B0F14)" alt="Buy the Developer a Coffee" />
-\</a>
+\<a href="#-developer"> \<img src="[https://img.shields.io/badge/☕\_BUY_THE_DEVELOPER_A_COFFEE-6F4E37?style=for-the-badge&labelColor=0B0F14](https://img.shields.io/badge/☕_BUY_THE_DEVELOPER_A_COFFEE-6F4E37?style=for-the-badge\&labelColor=0B0F14)" alt="Buy the Developer a Coffee" /> \</a>
 
 \<br />\<br />
 
@@ -234,7 +245,7 @@ OX-Player/
 
 \<div align="center">
 
-
+**OX-PLAYER · MADE WITH PYTHON**
 
 \</div>
 
