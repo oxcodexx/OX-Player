@@ -41,7 +41,7 @@ A simple idea: **your music, right inside your terminal.**
 
 https://github.com/user-attachments/assets/2549adfa-b84d-496c-9eca-ab33698b1ad5
 
-*OX-Player running in the terminal.*
+
 
 </div>
 
