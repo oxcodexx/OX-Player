@@ -90,7 +90,7 @@ Pause, resume, and stop playback from the keyboard.
 </td>
 <td width="50%" valign="top">
 
-### ⚡ Python Powered
+### ⤹🜲› Python Powered
 
 Built with Python 3.12+, Pygame, and Readchar.
 
