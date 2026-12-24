@@ -2,7 +2,7 @@
 import os
 import readchar
 
-from player import (
+from .player import (
     init_player,
     play_music,
     pause_music,
