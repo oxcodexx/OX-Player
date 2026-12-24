@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://readme-svg-typing-generator.vercel.app/api?lines=OX-PLAYER;YOUR+MUSIC+IN+THE+TERMINAL.&animation=typing&color=00E5FF&background=00000000&size=34&center=true&vCenter=true&width=850&height=100&duration=3000&pause=1200" alt="OX-Player animated title" />
 
@@ -10,7 +10,6 @@
 <a href="https://www.pygame.org/"><img src="https://img.shields.io/badge/Audio-Pygame-00A86B?style=flat-square" alt="Pygame" /></a>
 <a href="https://pypi.org/project/readchar/"><img src="https://img.shields.io/badge/Input-Readchar-444444?style=flat-square" alt="Readchar" /></a>
 <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-3A8BE2?style=flat-square" alt="Platforms" />
-<img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="License" />
 
 <br /><br />
 
@@ -34,7 +33,28 @@ You can play local tracks, move through your library, pause and resume, stop pla
 
 ## ▶ Preview
 
-<!-- DEMO PLACEHOLDER: add the optimized GIF from assets/ once the recording path is confirmed -->
+<div align="center">
+
+**OX-PLAYER — LIVE DEMO**
+
+<a href="https://github.com/oxcodexx/OX-Player/blob/main/assets/OX-Player-Test.mp4">
+<img src="https://img.shields.io/badge/▶_WATCH_OX--PLAYER_DEMO-00E5FF?style=for-the-badge&labelColor=0B0F14" alt="Watch OX-Player Demo" />
+</a>
+
+<br />
+
+[Open the original MP4 recording](https://github.com/oxcodexx/OX-Player/blob/main/assets/OX-Player-Test.mp4)
+
+</div>
+
+<!--
+For inline playback on GitHub:
+Upload OX-Player-Test.mp4 through the GitHub README web editor.
+Replace the placeholder below with the GitHub-generated user-attachments URL.
+Keep the generated URL on the video src attribute.
+-->
+
+<!-- <video src="PASTE_GITHUB_VIDEO_ATTACHMENT_URL_HERE" controls></video> -->
 
 ## ✦ Features
 
@@ -43,12 +63,14 @@ You can play local tracks, move through your library, pause and resume, stop pla
 <td width="50%" valign="top">
 
 ### ♫ Music Playback
+
 Play local audio files straight from the terminal.
 
 </td>
 <td width="50%" valign="top">
 
 ### ⌨ Keyboard Navigation
+
 Move through your library with the arrow keys and play tracks with Enter.
 
 </td>
@@ -57,12 +79,14 @@ Move through your library with the arrow keys and play tracks with Enter.
 <td width="50%" valign="top">
 
 ### ◉ Track Navigation
+
 Jump to the next or previous track with a single key press.
 
 </td>
 <td width="50%" valign="top">
 
 ### ◈ Volume Control
+
 Raise or lower playback volume with `+` and `-`.
 
 </td>
@@ -71,12 +95,14 @@ Raise or lower playback volume with `+` and `-`.
 <td width="50%" valign="top">
 
 ### ▣ Playback Management
+
 Pause, resume, and stop playback from the keyboard.
 
 </td>
 <td width="50%" valign="top">
 
 ### ⚡ Python Powered
+
 Built with Python 3.12+, Pygame, and Readchar.
 
 </td>
@@ -145,7 +171,7 @@ mkdir -p music
 
 Example layout:
 
-```
+```text
 OX-Player/
 └── music/
     ├── track-one.mp3
@@ -171,7 +197,7 @@ python -m oxplayer.main
 
 ## ◇ Project Structure
 
-```
+```text
 OX-Player/
 ├── music/
 ├── src/
@@ -186,7 +212,7 @@ OX-Player/
 | :--- | :--- |
 | `src/oxplayer/__init__.py` | Marks `oxplayer` as a Python package |
 | `src/oxplayer/main.py` | Entry point, started with `python -m oxplayer.main` |
-| `src/oxplayer/player.py` | Playback, track selection, and volume handling |
+| `src/oxplayer/player.py` | Playback and volume handling |
 | `requirements.txt` | Lists `pygame` and `readchar` |
 | `music/` | Your local audio files |
 
@@ -207,7 +233,9 @@ OX-Player/
 
 *Fuel the code. Keep the music playing.*
 
-<a href="#-developer"><img src="https://img.shields.io/badge/☕_Buy_the_Developer_a_Coffee-6F4E37?style=for-the-badge&labelColor=0B0F14" alt="Buy the Developer a Coffee" /></a>
+<a href="#-developer">
+<img src="https://img.shields.io/badge/☕_BUY_THE_DEVELOPER_A_COFFEE-6F4E37?style=for-the-badge&labelColor=0B0F14" alt="Buy the Developer a Coffee" />
+</a>
 
 </div>
 
