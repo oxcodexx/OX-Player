@@ -1,108 +1,106 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-svg-typing-generator.vercel.app/api?lines=OX-PLAYER;YOUR+MUSIC.+YOUR+TERMINAL.&animation=typing&color=00E5FF&background=00000000&size=34&center=true&vCenter=true&width=850&height=100&duration=3000&pause=1200](https://readme-svg-typing-generator.vercel.app/api?lines=OX-PLAYER;YOUR+MUSIC.+YOUR+TERMINAL.\&animation=typing\&color=00E5FF\&background=00000000\&size=34\&center=true\&vCenter=true\&width=850\&height=100\&duration=3000\&pause=1200)" alt="OX-Player animated title" />
+<img src="https://readme-svg-typing-generator.vercel.app/api?lines=OX-PLAYER;YOUR+MUSIC.+YOUR+TERMINAL.&amp;animation=typing&amp;color=00E5FF&amp;background=00000000&amp;size=34&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=100&amp;duration=3000&amp;pause=1200" alt="OX-Player animated title" />
 
-\<p>
-&#x20; \<strong>A terminal music player built for people who love music and the command line.\</strong>
-\</p>
+<p><strong>A terminal music player built for people who love music and the command line.</strong></p>
 
-\<img src="[https://img.shields.io/badge/Python-3.12+-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12+-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Audio-Pygame-00A86B?style=flat-square](https://img.shields.io/badge/Audio-Pygame-00A86B?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Interface-Terminal-20232A?style=flat-square&logo=windowsterminal&logoColor=white](https://img.shields.io/badge/Interface-Terminal-20232A?style=flat-square\&logo=windowsterminal\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-8A2BE2?style=flat-square](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-8A2BE2?style=flat-square)" />
+<img src="https://img.shields.io/badge/Python-3.12+-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Audio-Pygame-00A86B?style=flat-square" alt="Pygame" />
+<img src="https://img.shields.io/badge/Interface-Terminal-20232A?style=flat-square&amp;logo=windowsterminal&amp;logoColor=white" alt="Terminal" />
+<img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-8A2BE2?style=flat-square" alt="Platforms" />
 
-\<br />\<br />
+<br /><br />
 
-\<a href="[https://github.com/oxcodexx/OX-Player](https://github.com/oxcodexx/OX-Player)">
-&#x20; \<img src="[https://img.shields.io/badge/VIEW%20SOURCE-00D9FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/VIEW%20SOURCE-00D9FF?style=for-the-badge\&logo=github\&logoColor=black)" />
-\</a>
+<a href="https://github.com/oxcodexx/OX-Player">
+  <img src="https://img.shields.io/badge/VIEW_SOURCE-00D9FF?style=for-the-badge&amp;logo=github&amp;logoColor=black" alt="View source" />
+</a>
 
-\<br />\<br />
+<br /><br />
 
-\<img src="[https://readme-svg-wave-divider-generator.vercel.app/wave?type=sine&color_top=00D9FF&color_bottom=111827&height=90&amplitude=22&frequency=1.5&layers=2](https://readme-svg-wave-divider-generator.vercel.app/wave?type=sine\&color_top=00D9FF\&color_bottom=111827\&height=90\&amplitude=22\&frequency=1.5\&layers=2)" width="100%" alt="Animated audio wave divider" />
+<img src="https://readme-svg-wave-divider-generator.vercel.app/wave?type=sine&amp;color_top=00D9FF&amp;color_bottom=111827&amp;height=90&amp;amplitude=22&amp;frequency=1.5&amp;layers=2" width="100%" alt="Animated wave divider" />
 
-\</div>
+</div>
 
-## ♪ About OX-Player
+## ♪ About
 
 OX-Player is a terminal-based music player written in Python.
 
-I wanted to build something that brings a music-player experience directly into the terminal, without needing a graphical music application.
+I wanted to build something that brings a music-player experience directly into the terminal, without needing a separate graphical music application.
 
-It uses Pygame for audio playback and Readchar for keyboard input. You can browse your local tracks, control playback, switch songs, and adjust volume using simple keyboard controls.
+It uses Pygame for audio playback and Readchar for keyboard input. You can play local tracks, navigate through your music, manage playback, and adjust the volume using your keyboard.
 
-Nothing complicated. Just a terminal, your music, and a little bit of Python.
+Simple idea. Clean interface. Music right inside your terminal.
 
 ## ▰ Preview
 
-\<div align="center">
+<div align="center">
 
-\<!-- Replace this section with your actual OX-Player demo video/GIF when ready. -->
+<img src="https://readme-svg-typing-generator.vercel.app/api?lines=NOW+PLAYING...;MUSIC+IN+YOUR+TERMINAL.&amp;animation=fade&amp;color=00E5FF&amp;background=00000000&amp;size=20&amp;center=true&amp;width=650&amp;height=55" alt="Now playing animation" />
 
-\<img src="[https://readme-svg-typing-generator.vercel.app/api?lines=NOW+PLAYING...;MUSIC+IN+YOUR+TERMINAL.&animation=fade&color=00E5FF&background=00000000&size=20&center=true&width=650&height=55](https://readme-svg-typing-generator.vercel.app/api?lines=NOW+PLAYING...;MUSIC+IN+YOUR+TERMINAL.\&animation=fade\&color=00E5FF\&background=00000000\&size=20\&center=true\&width=650\&height=55)" alt="Now playing animation" />
+<br />
 
-\<br />
+<strong>OX-PLAYER / TERMINAL EXPERIENCE</strong>
 
-\<strong>OX-PLAYER / TERMINAL EXPERIENCE\</strong>
+<br /><br />
 
-\</div>
+<!-- Add your actual demo GIF or video preview here. -->
+
+</div>
 
 ## ✦ Features
 
-\<table>
-\<tr>
-\<td width="50%">
-\<h3>♫ Music Playback\</h3>
-Play your local music files directly from the terminal.
-\</td>
-\<td width="50%">
-\<h3>⌨ Keyboard Controls\</h3>
-Navigate and control playback without a mouse.
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
-\<h3>◉ Track Navigation\</h3>
-Move between your songs with simple key presses.
-\</td>
-\<td width="50%">
-\<h3>◈ Volume Control\</h3>
-Increase or decrease playback volume instantly.
-\</td>
-\</tr>
-\<tr>
-\<td width="50%">
-\<h3>▣ Playback Management\</h3>
-Pause, resume, and stop music whenever you want.
-\</td>
-\<td width="50%">
-\<h3>⚡ Python Powered\</h3>
-Built using Python and lightweight libraries.
-\</td>
-\</tr>
-\</table>
+<table>
+<tr>
+<td width="50%">
+<h3>♫ Music Playback</h3>
+Play local music files directly from the terminal.
+</td>
+<td width="50%">
+<h3>⌨ Keyboard Navigation</h3>
+Navigate through your music using keyboard controls.
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>◉ Track Navigation</h3>
+Switch between tracks with simple key presses.
+</td>
+<td width="50%">
+<h3>◈ Volume Control</h3>
+Adjust playback volume directly from the keyboard.
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>▣ Playback Management</h3>
+Pause, resume, and stop your music.
+</td>
+<td width="50%">
+<h3>⚡ Python Powered</h3>
+Built with Python and Pygame.
+</td>
+</tr>
+</table>
 
 ## ⌨ Keyboard Shortcuts
 
-\<div align="center">
+<div align="center">
 
-|    Key    | Function            |
-| :-------: | :------------------ |
-| `↑` / `↓` | Navigate songs      |
-|  `ENTER`  | Play selected track |
-|  `SPACE`  | Pause / Resume      |
-|    `N`    | Next track          |
-|    `B`    | Previous track      |
-|    `S`    | Stop playback       |
-|    `+`    | Increase volume     |
-|    `-`    | Decrease volume     |
-|    `Q`    | Quit player         |
+| Key | Function |
+|:---:|:---|
+| `↑` / `↓` | Navigate songs |
+| `ENTER` | Play selected track |
+| `SPACE` | Pause / Resume |
+| `N` | Next track |
+| `B` | Previous track |
+| `S` | Stop playback |
+| `+` | Increase volume |
+| `-` | Decrease volume |
+| `Q` | Quit player |
 
-\</div>
+</div>
 
-\<blockquote>
-\<strong>Volume control note:\</strong> OX-Player uses the keyboard for volume adjustment. Press \<code>+\</code> or \<code>-\</code> to change the volume. Ctrl + click does not increase or decrease the volume — that's simply not how this player works.
-\</blockquote>
+> **Volume control:** Use the `+` and `-` keys to adjust volume. Ctrl + click isn't used for volume control in OX-Player; all playback controls are keyboard-based.
 
 ## ⚙ Installation
 
@@ -118,7 +116,7 @@ Built using Python and lightweight libraries.
 git clone https://github.com/oxcodexx/OX-Player.git
 ```
 
-### 2. Enter the project directory
+### 2. Navigate to the project
 
 ```bash
 cd OX-Player
@@ -132,9 +130,9 @@ python -m pip install -r requirements.txt
 
 ### 4. Add your music
 
-Put your audio files inside the `music` directory in the project root.
+Place your audio files inside the `music` directory in the project root.
 
-If it doesn't exist, create it.
+If the directory doesn't exist, create it.
 
 **Windows (PowerShell)**
 
@@ -148,30 +146,30 @@ mkdir music
 mkdir -p music
 ```
 
-Example:
+Your music folder should look something like this:
 
 ```text
 OX-Player/
-├── music/
-│   ├── track-one.mp3
-│   ├── track-two.mp3
-│   └── track-three.mp3
+└── music/
+    ├── track-one.mp3
+    ├── track-two.mp3
+    └── track-three.mp3
 ```
 
 ### 5. Launch OX-Player
 
-From the project root, run:
+From the project root:
 
 ```bash
 cd src
 python -m oxplayer.main
 ```
 
-\<div align="center">
+<div align="center">
 
-\<strong>That's it. You're ready to play.\</strong>
+<strong>You're ready. Let the music play.</strong>
 
-\</div>
+</div>
 
 ## ◈ Project Structure
 
@@ -192,43 +190,49 @@ OX-Player/
 
 ## 🛠 Built With
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://www.python.org/](https://www.python.org/)">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" /> \</a> \<a href="[https://www.pygame.org/](https://www.pygame.org/)">   \<img src="[https://img.shields.io/badge/Pygame-00A86B?style=for-the-badge](https://img.shields.io/badge/Pygame-00A86B?style=for-the-badge)" /> \</a> \<a href="[https://pypi.org/project/readchar/](https://pypi.org/project/readchar/)">   \<img src="[https://img.shields.io/badge/Readchar-444444?style=for-the-badge](https://img.shields.io/badge/Readchar-444444?style=for-the-badge)" /> \</a>
+<a href="https://www.python.org/">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+</a>
+<a href="https://www.pygame.org/">
+  <img src="https://img.shields.io/badge/Pygame-00A86B?style=for-the-badge" alt="Pygame" />
+</a>
+<a href="https://pypi.org/project/readchar/">
+  <img src="https://img.shields.io/badge/Readchar-444444?style=for-the-badge" alt="Readchar" />
+</a>
 
-\</div>
+</div>
 
 ## 📦 Dependencies
 
-The project uses:
-
-| Package    | Purpose        |
-| ---------- | -------------- |
-| `pygame`   | Audio playback |
+| Package | Purpose |
+|:---|:---|
+| `pygame` | Audio playback |
 | `readchar` | Keyboard input |
 
-Install everything with:
+Install all dependencies using:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ## 👨‍💻 Developer
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-svg-typing-generator.vercel.app/api?lines=BUILT+BY+OMNEX;MADE+WITH+PYTHON.&animation=typing&color=00D9FF&background=00000000&size=22&center=true&width=550&height=65](https://readme-svg-typing-generator.vercel.app/api?lines=BUILT+BY+OMNEX;MADE+WITH+PYTHON.\&animation=typing\&color=00D9FF\&background=00000000\&size=22\&center=true\&width=550\&height=65)" alt="Developer animation" />
+<img src="https://readme-svg-typing-generator.vercel.app/api?lines=BUILT+BY+OMNEX;MADE+WITH+PYTHON.&amp;animation=typing&amp;color=00D9FF&amp;background=00000000&amp;size=22&amp;center=true&amp;width=550&amp;height=65" alt="Built by OmneX" />
 
-\<strong>OmneX\</strong>
+<h3>OmneX</h3>
 
-\<a href="[https://github.com/oxcodexx](https://github.com/oxcodexx)">GitHub Profile\</a>
+<a href="https://github.com/oxcodexx">GitHub Profile</a>
 
-\<br />\<br />
+<br /><br />
 
-\<img src="[https://readme-svg-wave-divider-generator.vercel.app/wave?type=smooth&color_top=111827&color_bottom=00D9FF&height=75&amplitude=18&frequency=1.2&layers=2](https://readme-svg-wave-divider-generator.vercel.app/wave?type=smooth\&color_top=111827\&color_bottom=00D9FF\&height=75\&amplitude=18\&frequency=1.2\&layers=2)" width="100%" alt="Wave footer" />
+<img src="https://readme-svg-wave-divider-generator.vercel.app/wave?type=smooth&amp;color_top=111827&amp;color_bottom=00D9FF&amp;height=75&amp;amplitude=18&amp;frequency=1.2&amp;layers=2" width="100%" alt="Animated footer wave" />
 
-\<h3>Keep the music playing. ♪\</h3>
+<h3>Keep the music playing. ♪</h3>
 
-\<sub>OX-CODEX · 2026\</sub>
+<sub>OX-CODEX · 2026</sub>
 
-\</div>
+</div>
